@@ -136,8 +136,8 @@
                             </iframe>
                         </div>
                         <div class="mt-3 px-2 flex items-center justify-between text-xs text-slate-600 font-medium">
-                            <span>🎬 Novedades</span>
-                            <span class="text-[#39A900] font-mono font-bold"></span>
+                            <span>🎬 Novedades · Alma 3D Lab</span>
+                            <span class="text-[#39A900] font-mono font-bold">Cápsula 01</span>
                         </div>
                     </div>
                 </div>
@@ -181,7 +181,7 @@
             <div id="content-1" class="p-6 sm:p-8 space-y-6">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="px-3 py-1 rounded-md bg-[#39A900]/10 text-[#2B8200] border border-[#39A900]/25 text-xs font-bold">✓ Disponible · 2 Cápsulas</span>
-                    <span class="text-xs text-slate-500 font-mono">Duración estimada: 0:00 - 3:00 min</span>
+                    <span class="text-xs text-slate-500 font-mono">Duración estimada: 0:00 - 4:30 min</span>
                 </div>
 
                 <!-- Two Videos Row -->
@@ -199,332 +199,21 @@
                         </div>
                         <div class="px-1 flex items-center justify-between text-xs text-slate-600">
                             <span class="font-semibold text-[#00324D]">Parte 1 · Introducción al Reto Creativo</span>
-                            <span class="font-mono text-[#39A900] font-bold">01 / 01</span>
+                            <span class="font-mono text-[#39A900] font-bold">01 / 02</span>
                         </div>
                     </div>
 
-                    <!-- Video 1.2 (Placeholder for Prompt Demo Video) -->
+                    <!-- Video 1.2 (Active) -->
                     <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-2.5">
-                       <div class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900 shadow-sm">
-                           <iframe 
+                        <div class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900 shadow-sm">
+                            <iframe 
                                 src="https://www.youtube.com/embed/GFqOCOYA28o" 
                                 class="w-full h-full border-0" 
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
                                 allowfullscreen
                                 title="Video 1.2: Uso del Prompt y Sugerencias IA">
                             </iframe>
-                           
                         </div>
                         <div class="px-1 flex items-center justify-between text-xs text-slate-600">
                             <span class="font-semibold text-[#00324D]">Parte 2 · Ejercicio con Prompt IA</span>
-                            <span class="font-mono text-[#39A900] font-bold">01 / 02</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Objective, Evidence & Copyable Prompt Row -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-2">
-                    <div class="lg:col-span-6 space-y-4">
-                        <h3 class="text-lg font-bold text-[#00324D]">Objetivo</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Romper con el tutorial imitativo. Construirás una base modular estándar de minifigura Lego, pero tú decides la identidad: ¿un samurái cyberpunk, un médico espacial o tu alter ego?
-                        </p>
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <h4 class="text-xs font-mono uppercase font-bold text-[#39A900] mb-1">Evidencia de Aprendizaje</h4>
-                            <p class="text-sm text-slate-700">Diseño de <strong>Infografía IA</strong> que incluya: paleta de 3 colores, accesorios geométricos y descripción del concepto visual.</p>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 space-y-4">
-                        <!-- Copyable Prompt Box -->
-                        <div class="rounded-xl bg-slate-50 border border-slate-300 p-4 space-y-3 h-full flex flex-col justify-between">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono font-bold text-[#00324D]">Prompt IA · Concept Artist</span>
-                                <button onclick="copyPrompt('prompt-1', this)" class="px-3 py-1.5 rounded bg-[#39A900] hover:bg-[#2B8200] text-white text-xs font-bold transition">
-                                    Copiar Prompt
-                                </button>
-                            </div>
-                            <p id="prompt-1" class="text-xs text-slate-700 font-mono leading-relaxed bg-white p-3.5 rounded-lg border border-slate-200">Actúa como un diseñador de personajes y concept artist. Quiero crear una minifigura estilo Lego inspirada en [mi idea: ej. un astronauta metahumano, hijo de un humano que migró hace 20 años de la tierra hacia marte y que se terminó mezclando con una raza compatible que habita el planeta rojo. El personaje ha mutado y su morfología está condicionada por la atmósfera de marte]. Sugiéreme: 1) Paleta de 3 colores clave, 2) Dos accesorios geométricos simples que pueda modelar con primitivas básicas, y 3) Una breve descripción del concepto visual.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tab Content 2 (2 Videos Grid) -->
-            <div id="content-2" class="hidden p-6 sm:p-8 space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="px-3 py-1 rounded-md bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold">En Producción · 2 Cápsulas</span>
-                    <span class="text-xs text-slate-500 font-mono">Duración estimada: 3:00 - 6:30 min</span>
-                </div>
-
-                <!-- Two Videos Row -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Video 2.1 -->
-                    <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-2.5">
-                        <div class="aspect-video w-full rounded-lg bg-slate-100 border-2 border-dashed border-slate-300 flex flex-col items-center justify-center p-5 text-center overflow-hidden">
-                            <!-- Cuando tengas el enlace de YouTube, borra este contenido interno y descomenta el iframe de abajo -->
-                            <div class="w-10 h-10 rounded-full bg-[#39A900]/15 text-[#39A900] flex items-center justify-center mb-2 text-lg font-bold">▶</div>
-                            <p class="text-xs sm:text-sm font-bold text-[#00324D]">Video 2.1: Blueprints y Anatomía Modular</p>
-                            <p class="text-xs text-slate-500 mt-1">Espacio listo para incrustar el Video 1 de Contextualización.</p>
-                            <!--
-                            <iframe 
-                                src="https://www.youtube.com/embed/ID_VIDEO_2_1" 
-                                class="w-full h-full border-0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                                allowfullscreen
-                                title="Video 2.1: Blueprints y Anatomía Modular">
-                            </iframe>
-                            -->
-                        </div>
-                        <div class="px-1 flex items-center justify-between text-xs text-slate-600">
-                            <span class="font-semibold text-[#00324D]">Parte 1 · Proporciones y Vistas</span>
-                            <span class="font-mono text-[#39A900] font-bold">01 / 02</span>
-                        </div>
-                    </div>
-
-                    <!-- Video 2.2 -->
-                    <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-2.5">
-                        <div class="aspect-video w-full rounded-lg bg-slate-100 border-2 border-dashed border-slate-300 flex flex-col items-center justify-center p-5 text-center overflow-hidden">
-                            <!-- Cuando tengas el enlace de YouTube, borra este contenido interno y descomenta el iframe de abajo -->
-                            <div class="w-10 h-10 rounded-full bg-[#39A900]/15 text-[#39A900] flex items-center justify-center mb-2 text-lg font-bold">▶</div>
-                            <p class="text-xs sm:text-sm font-bold text-[#00324D]">Video 2.2: Topología Limpia (Quads vs. N-gons)</p>
-                            <p class="text-xs text-slate-500 mt-1">Espacio listo para incrustar el Video 2 de Contextualización.</p>
-                            <!--
-                            <iframe 
-                                src="https://www.youtube.com/embed/ID_VIDEO_2_2" 
-                                class="w-full h-full border-0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                                allowfullscreen
-                                title="Video 2.2: Topología Limpia">
-                            </iframe>
-                            -->
-                        </div>
-                        <div class="px-1 flex items-center justify-between text-xs text-slate-600">
-                            <span class="font-semibold text-[#00324D]">Parte 2 · Flujo de Malla</span>
-                            <span class="font-mono text-[#39A900] font-bold">02 / 02</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Conceptual Details + Prompt Row -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-2">
-                    <div class="lg:col-span-6 space-y-4">
-                        <h3 class="text-lg font-bold text-[#00324D]">Nivelación Técnica Previa</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Antes de abrir Autodesk Maya o Blender, analizaremos las proporciones de la minifigura en el primer video y comprenderemos en el segundo por qué la limpieza de malla determina el éxito en rigging y animación.
-                        </p>
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <h4 class="text-xs font-mono uppercase font-bold text-[#39A900] mb-1">Conceptos Clave</h4>
-                            <p class="text-sm text-slate-700">Lectura de Blueprints ortogonales, anatomía modular, importancia de polígonos de 4 lados (<em>Quads</em>) y prevención de <em>N-gons</em>.</p>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 space-y-4">
-                        <div class="rounded-xl bg-slate-50 border border-slate-300 p-4 space-y-3 h-full flex flex-col justify-between">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono font-bold text-[#00324D]">Prompt IA · Verificación Conceptual</span>
-                                <button onclick="copyPrompt('prompt-2', this)" class="px-3 py-1.5 rounded bg-[#39A900] hover:bg-[#2B8200] text-white text-xs font-bold transition">
-                                    Copiar Prompt
-                                </button>
-                            </div>
-                            <p id="prompt-2" class="text-xs text-slate-700 font-mono leading-relaxed bg-white p-3.5 rounded-lg border border-slate-200">Estoy preparando el modelado de un personaje por piezas modulares para animación. Explícame en 3 puntos concretos por qué en el modelado poligonal es fundamental mantener caras de 4 lados (quads) y evitar los n-gons en zonas de articulación.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tab Content 3 -->
-            <div id="content-3" class="hidden p-6 sm:p-8 space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="px-3 py-1 rounded-md bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold">En Producción</span>
-                    <span class="text-xs text-slate-500 font-mono">Duración estimada: 6:30 - 15:30 min</span>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-                    <div class="lg:col-span-6 space-y-4">
-                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
-                            <h4 class="text-sm font-bold text-[#00324D]">Fases del Modelado Guiado (RAP 1)</h4>
-                            <ul class="text-xs sm:text-sm text-slate-700 space-y-2.5">
-                                <li><strong class="text-[#39A900]">Fase A (Blocking):</strong> Primitivas cilíndricas y cúbicas con bajas subdivisiones.</li>
-                                <li><strong class="text-[#39A900]">Fase B (Extrusión):</strong> Modelado del torso con <em>Extrude</em> y biselado suave (<em>Bevel</em>).</li>
-                                <li><strong class="text-[#39A900]">Fase C (Simetría):</strong> Brazo, mano en tenaza y pierna usando <em>Mirror / Duplicate Special</em>.</li>
-                                <li><strong class="text-[#39A900]">Fase D (Accesorios):</strong> Modelado del elemento personalizado elegido en el Momento 1.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 space-y-4">
-                        <h3 class="text-lg font-bold text-[#00324D]">Copiloto de Resolución de Errores</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            ¿Te trabaste durante el modelado? Usa este prompt para diagnosticar problemas comunes de normales invertidas o escalas bloqueadas.
-                        </p>
-
-                        <div class="rounded-xl bg-slate-50 border border-slate-300 p-4 space-y-3">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono font-bold text-[#00324D]">Prompt IA · Soporte Técnico 3D</span>
-                                <button onclick="copyPrompt('prompt-3', this)" class="px-3 py-1.5 rounded bg-[#39A900] hover:bg-[#2B8200] text-white text-xs font-bold transition">
-                                    Copiar Prompt
-                                </button>
-                            </div>
-                            <p id="prompt-3" class="text-xs text-slate-700 font-mono leading-relaxed bg-white p-3.5 rounded-lg border border-slate-200">Estoy modelando en [Maya/Blender] y al aplicar un Extrude la geometría se ve oscura/negra, o las normales parecen invertidas. ¿Qué opciones del menú debo revisar para corregir la orientación de las caras y limpiar la transformación (Freeze Transformations)?</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tab Content 4 -->
-            <div id="content-4" class="hidden p-6 sm:p-8 space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="px-3 py-1 rounded-md bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold">Próximamente</span>
-                    <span class="text-xs text-slate-500 font-mono">Duración estimada: 15:30 - 20:00 min</span>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-                    <div class="lg:col-span-6 space-y-4">
-                        <h3 class="text-lg font-bold text-[#00324D]">Auditoría de Producción (RAP 2)</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            No basta con que el personaje se vea bien: debe ser técnicamente viable para las etapas de texturizado y rigging. Evalúa tu entrega con el checklist inferior y solicita una auditoría simulada a la IA.
-                        </p>
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <h4 class="text-xs font-mono uppercase font-bold text-[#39A900] mb-1">Entregable Final</h4>
-                            <p class="text-sm text-slate-700">Archivo 3D limpio (<code class="text-slate-900 font-semibold">.mb / .blend / .obj</code>) + Render 360° o captura <em>Wireframe on Shaded</em>.</p>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 space-y-4">
-                        <div class="rounded-xl bg-slate-50 border border-slate-300 p-4 space-y-3">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono font-bold text-[#00324D]">Prompt IA · Lead 3D Artist</span>
-                                <button onclick="copyPrompt('prompt-4', this)" class="px-3 py-1.5 rounded bg-[#39A900] hover:bg-[#2B8200] text-white text-xs font-bold transition">
-                                    Copiar Prompt
-                                </button>
-                            </div>
-                            <p id="prompt-4" class="text-xs text-slate-700 font-mono leading-relaxed bg-white p-3.5 rounded-lg border border-slate-200">Actúa como Lead 3D Artist de un estudio de animación. Voy a evaluarme a mí mismo frente a mi modelo de personaje. Hazme 4 preguntas de control técnico sobre topología, pivotes, historial y optimización para verificar si mi archivo está listo para pasar a la fase de texturizado y rigging.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Interactive Quality Checklist -->
-        <section id="checklist" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-5 sena-shadow">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <div>
-                    <h3 class="text-xl font-extrabold text-[#00324D]">Checklist Interactivo de Control de Calidad</h3>
-                    <p class="text-sm text-slate-600">Verifica cada criterio técnico antes de exportar tu archivo final:</p>
-                </div>
-                <span id="checklist-progress" class="text-xs font-mono font-bold px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700 border border-slate-300">
-                    0 / 4 Completados
-                </span>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <label class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#39A900] cursor-pointer transition">
-                    <input type="checkbox" onchange="updateChecklist()" class="check-item mt-1 w-4 h-4 rounded accent-[#39A900]">
-                    <div class="text-sm">
-                        <span class="font-bold text-[#00324D] block">1. Pivotes y Escala Estandarizada</span>
-                        <span class="text-slate-600 text-xs">Pivotes centrados en los puntos de articulación y transformaciones limpias (Freeze Transformations).</span>
-                    </div>
-                </label>
-
-                <label class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#39A900] cursor-pointer transition">
-                    <input type="checkbox" onchange="updateChecklist()" class="check-item mt-1 w-4 h-4 rounded accent-[#39A900]">
-                    <div class="text-sm">
-                        <span class="font-bold text-[#00324D] block">2. Nomenclatura en Outliner</span>
-                        <span class="text-slate-600 text-xs">Todas las piezas nombradas ordenadamente (ej. <code>geo_cabeza</code>, <code>geo_torso</code>, <code>geo_brazo_izq</code>).</span>
-                    </div>
-                </label>
-
-                <label class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#39A900] cursor-pointer transition">
-                    <input type="checkbox" onchange="updateChecklist()" class="check-item mt-1 w-4 h-4 rounded accent-[#39A900]">
-                    <div class="text-sm">
-                        <span class="font-bold text-[#00324D] block">3. Historial de Modelado Borrado</span>
-                        <span class="text-slate-600 text-xs">Nodos de construcción eliminados (<em>Delete by Type &gt; History</em>) para evitar errores de peso.</span>
-                    </div>
-                </label>
-
-                <label class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#39A900] cursor-pointer transition">
-                    <input type="checkbox" onchange="updateChecklist()" class="check-item mt-1 w-4 h-4 rounded accent-[#39A900]">
-                    <div class="text-sm">
-                        <span class="font-bold text-[#00324D] block">4. Topología Limpia (0 N-gons)</span>
-                        <span class="text-slate-600 text-xs">Malla compuesta por cuadriláteros (<em>quads</em>), sin caras internas ocultas ni vértices duplicados.</span>
-                    </div>
-                </label>
-            </div>
-        </section>
-
-        <!-- Gallery Reference Banner -->
-        <section id="galeria" class="bg-white rounded-2xl border-2 border-[#39A900]/30 p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 sena-shadow">
-            <div class="space-y-2 max-w-2xl">
-                <span class="text-xs font-mono text-[#39A900] uppercase font-bold">Banco de Referencia Pedagógica</span>
-                <h3 class="text-xl font-extrabold text-[#00324D]">Galería de Entregas de Aprendices SENA</h3>
-                <p class="text-sm text-slate-600">
-                    Explora los personajes modelados por promociones anteriores. Observa cómo una misma estructura modular puede transformarse en propuestas visuales completamente distintas.
-                </p>
-            </div>
-            <a href="https://drive.google.com/drive/folders/103dqm77AGZ7i8fxoEyU2bzdibGWzDmLw?usp=drive_link" target="_blank" class="shrink-0 px-6 py-3 rounded-xl bg-[#39A900] hover:bg-[#2B8200] text-white font-bold text-sm transition shadow-md">
-                Explorar Galería en Drive ↗
-            </a>
-        </section>
-
-    </main>
-
-    <!-- Institutional Footer -->
-    <footer class="bg-[#00324D] text-slate-200 border-t-4 border-[#39A900] py-10 text-xs">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="space-y-1 text-center sm:text-left">
-                <p class="font-bold text-white text-sm">Alma 3D Lab · Recurso Didáctico Multimedia</p>
-                <p class="text-slate-300">Servicio Nacional de Aprendizaje – SENA · Red de Informática, diseño y desarrollo de software</p>
-            </div>
-            <div class="text-center sm:text-right text-slate-300">
-                <p>Centro de Gestión de Mercados, Logística y Tecnologías de la Información</p>
-                <p class="text-[#6CE026] font-semibold mt-0.5">Formación Profesional Integral · Bogotá D.C.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        function switchTab(num) {
-            for (let i = 1; i <= 4; i++) {
-                const tab = document.getElementById('tab-' + i);
-                const content = document.getElementById('content-' + i);
-                if (i === num) {
-                    tab.classList.add('tab-active');
-                    tab.classList.remove('text-slate-600');
-                    content.classList.remove('hidden');
-                } else {
-                    tab.classList.remove('tab-active');
-                    tab.classList.add('text-slate-600');
-                    content.classList.add('hidden');
-                }
-            }
-        }
-
-        function copyPrompt(elementId, btn) {
-            const text = document.getElementById(elementId).innerText;
-            navigator.clipboard.writeText(text).then(() => {
-                const original = btn.innerText;
-                btn.innerText = '¡Copiado! ✓';
-                btn.classList.replace('bg-[#39A900]', 'bg-[#00324D]');
-                setTimeout(() => {
-                    btn.innerText = original;
-                    btn.classList.replace('bg-[#00324D]', 'bg-[#39A900]');
-                }, 2000);
-            });
-        }
-
-        function updateChecklist() {
-            const items = document.querySelectorAll('.check-item');
-            let checked = 0;
-            items.forEach(item => { if (item.checked) checked++; });
-            const badge = document.getElementById('checklist-progress');
-            badge.innerText = `${checked} / ${items.length} Completados`;
-            if (checked === items.length) {
-                badge.className = 'text-xs font-mono font-bold px-3.5 py-1.5 rounded-full bg-[#39A900] text-white';
-            } else {
-                badge.className = 'text-xs font-mono font-bold px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700 border border-slate-300';
-            }
-        }
-    </script>
-</body>
-</html>
+                            <span class="font
