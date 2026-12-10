@@ -434,10 +434,10 @@
                 </div>
             </div>
 
-            <!-- Tab Content 3 (6 Video Tutorials + Key Concepts + Evidence + Prompt) -->
+            <!-- Tab Content 3 (6 Video Tutorials + Preproducción Blueprints + Key Concepts + Evidence + Prompt) -->
             <div id="content-3" class="hidden p-6 sm:p-8 space-y-6">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="px-3 py-1 rounded-md bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold">En Producción · 6 Videotutoriales</span>
+                    <span class="px-3 py-1 rounded-md bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold">En Producción · Preproducción + 6 Videotutoriales</span>
                     <span class="text-xs text-slate-500 font-mono">Duración estimada: 8:00 - 18:30 min</span>
                 </div>
 
@@ -490,7 +490,6 @@
                                 allowfullscreen
                                 title="3. Creación del proyecto y optimización de primitivas">
                             </iframe>
-                            -->
                         </div>
                         <div class="px-1 flex items-center justify-between text-xs text-slate-600">
                             <span class="font-semibold text-[#00324D]">Tutorial 03 · Setup y Blocking</span>
@@ -501,7 +500,6 @@
                     <!-- Tutorial 4 -->
                     <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-2.5">
                         <div class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900 shadow-sm flex flex-col items-center justify-center p-5 text-center">
-                           
                             <iframe 
                                 src="https://www.youtube.com/embed/ZrvM5pm7mt8" 
                                 class="w-full h-full border-0" 
@@ -510,7 +508,6 @@
                                 allowfullscreen
                                 title="4. Modelado de cabeza">
                             </iframe>
-                            -->
                         </div>
                         <div class="px-1 flex items-center justify-between text-xs text-slate-600">
                             <span class="font-semibold text-[#00324D]">Tutorial 04 · Cabeza Modular</span>
@@ -571,23 +568,24 @@
                         <div class="p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
                             <h4 class="text-sm font-bold text-[#00324D]">Fases del Modelado Guiado (RAP 1)</h4>
                             <ul class="text-xs sm:text-sm text-slate-700 space-y-2.5">
-                                <li><strong class="text-[#39A900]">Fase A (Herramientas y Setup):</strong> Dominio de <em>Extrude</em> y <em>Multi-Cut</em>, creación de proyecto en Maya y primitivas base.</li>
+                                <li><strong class="text-[#39A900]">Tarea Previa (Planos / Blueprints):</strong> A partir del concepto desarrollado en el Momento 1, genera los <strong>planos ortogonales</strong> (vista frontal y lateral) de tu minifigura Lego con su paleta cromática y accesorios para usarlos como guía de proporción en Maya.</li>
+                                <li><strong class="text-[#39A900]">Fase A (Herramientas y Setup):</strong> Dominio de <em>Extrude</em> y <em>Multi-Cut</em>, creación de proyecto en Maya, importación de planos (<em>Image Planes</em>) y primitivas base.</li>
                                 <li><strong class="text-[#39A900]">Fase B (Cabeza y Torso):</strong> Modelado modular con extrusiones, cortes de soporte y biselado suave (<em>Bevel</em>).</li>
                                 <li><strong class="text-[#39A900]">Fase C (Extremidades y Simetría):</strong> Brazos, manos en tenaza, pelvis y piernas usando <em>Mirror / Duplicate Special</em>.</li>
-                                <li><strong class="text-[#39A900]">Fase D (Accesorios):</strong> Modelado del elemento personalizado elegido en el Momento 1.</li>
+                                <li><strong class="text-[#39A900]">Fase D (Accesorios):</strong> Modelado del elemento personalizado definido en tus planos.</li>
                             </ul>
                         </div>
 
                         <!-- Conceptos Clave -->
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <h4 class="text-xs font-mono uppercase font-bold text-[#39A900] mb-1">Conceptos Clave</h4>
-                            <p class="text-sm text-slate-700">Jerarquía de proyecto en Maya, extrusión (<em>Extrude</em>), cortes de soporte (<em>Multi-Cut</em>), biselado (<em>Bevel</em>), simetría (<em>Mirror</em>), orientación de normales y <em>Freeze Transformations</em>.</p>
+                            <p class="text-sm text-slate-700">Planos ortogonales (<em>Blueprints</em>) y anatomía modular, jerarquía de proyecto en Maya, extrusión (<em>Extrude</em>), cortes de soporte (<em>Multi-Cut</em>), biselado (<em>Bevel</em>), simetría (<em>Mirror</em>), orientación de normales y <em>Freeze Transformations</em>.</p>
                         </div>
 
                         <!-- Evidencia de Aprendizaje -->
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <h4 class="text-xs font-mono uppercase font-bold text-[#39A900] mb-1">Evidencia de Aprendizaje</h4>
-                            <p class="text-sm text-slate-700"><strong>Modelo 3D de Lego optimizado</strong> (con todos los módulos y accesorios personalizados ensamblados, limpio y nombrado en escena).</p>
+                            <p class="text-sm text-slate-700"><strong>Planos / Blueprints del personaje</strong> (vistas frontal y lateral con paleta y accesorios) + <strong>Modelo 3D de Lego optimizado</strong> (con todos los módulos y accesorios personalizados ensamblados, limpio y nombrado en escena).</p>
                         </div>
                     </div>
 
@@ -603,7 +601,7 @@
                                 </div>
                                 <h3 class="text-base font-bold text-[#00324D]">Copiloto de Resolución de Errores</h3>
                                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                                    ¿Te trabaste durante el modelado? Usa este prompt para diagnosticar problemas comunes de normales invertidas o escalas bloqueadas.
+                                    ¿Te quedaste varado durante el proceso de modelado? Usa este prompt para diagnosticar problemas comunes de normales invertidas o escalas bloqueadas.
                                 </p>
                             </div>
 
@@ -630,7 +628,6 @@
                     </div>
                 </div>
             </div>
-
             <!-- Tab Content 4 -->
             <div id="content-4" class="hidden p-6 sm:p-8 space-y-6">
                 <div class="flex flex-wrap items-center justify-between gap-2">
